@@ -1,0 +1,24 @@
+CRITICAL - 2024-03-25 21:44:15 --> Unable to connect to the database.
+#0 /app/api/system/Database/BaseConnection.php(646): CodeIgniter\Database\BaseConnection->initialize()
+#1 /app/api/app/Controllers/Commondata.php(182): CodeIgniter\Database\BaseConnection->query()
+#2 /app/api/system/CodeIgniter.php(920): App\Controllers\Commondata->validateToken()
+#3 /app/api/system/CodeIgniter.php(406): CodeIgniter\CodeIgniter->runController()
+#4 /app/api/system/CodeIgniter.php(314): CodeIgniter\CodeIgniter->handleRequest()
+#5 /app/api/public/index.php(45): CodeIgniter\CodeIgniter->run()
+#6 {main}
+CRITICAL - 2024-03-25 21:44:15 --> Unable to connect to the database.
+#0 /app/api/system/Database/BaseConnection.php(646): CodeIgniter\Database\BaseConnection->initialize()
+#1 /app/api/app/Controllers/Login.php(32): CodeIgniter\Database\BaseConnection->query()
+#2 /app/api/system/CodeIgniter.php(920): App\Controllers\Login->index()
+#3 /app/api/system/CodeIgniter.php(406): CodeIgniter\CodeIgniter->runController()
+#4 /app/api/system/CodeIgniter.php(314): CodeIgniter\CodeIgniter->handleRequest()
+#5 /app/api/public/index.php(45): CodeIgniter\CodeIgniter->run()
+#6 {main}
+CRITICAL - 2024-03-25 21:44:42 --> Unable to connect to the database.
+#0 /app/api/system/Database/BaseConnection.php(646): CodeIgniter\Database\BaseConnection->initialize()
+#1 /app/api/app/Controllers/Login.php(32): CodeIgniter\Database\BaseConnection->query()
+#2 /app/api/system/CodeIgniter.php(920): App\Controllers\Login->index()
+#3 /app/api/system/CodeIgniter.php(406): CodeIgniter\CodeIgniter->runController()
+#4 /app/api/system/CodeIgniter.php(314): CodeIgniter\CodeIgniter->handleRequest()
+#5 /app/api/public/index.php(45): CodeIgniter\CodeIgniter->run()
+#6 {main}

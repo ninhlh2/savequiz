@@ -1,0 +1,11 @@
+CRITICAL - 2023-05-12 03:38:27 --> Uncaught ErrorException: Undefined property: Config\Exceptions::$sensitiveDataInTrace in /opt/bitnami/codeigniter/system/Debug/Exceptions.php:242
+Stack trace:
+#0 /opt/bitnami/codeigniter/system/Debug/Exceptions.php(242): CodeIgniter\Debug\Exceptions->errorHandler()
+#1 /opt/bitnami/codeigniter/system/Debug/Exceptions.php(225): CodeIgniter\Debug\Exceptions->collectVars()
+#2 /opt/bitnami/codeigniter/system/Debug/Exceptions.php(232): CodeIgniter\Debug\Exceptions->CodeIgniter\Debug\{closure}()
+#3 /opt/bitnami/codeigniter/system/Debug/Exceptions.php(116): CodeIgniter\Debug\Exceptions->render()
+#4 [internal function]: CodeIgniter\Debug\Exceptions->exceptionHandler()
+#5 {main}
+  thrown
+#0 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+#1 {main}

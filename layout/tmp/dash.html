@@ -1,0 +1,80 @@
+                <main>
+                    <div class="container-fluid px-4">
+                        <h1 class="mt-4">Trang chủ</h1>
+                        <ol class="breadcrumb mb-4">
+                            <li class="breadcrumb-item active"> </li>
+                        </ol>
+                        <div class="row admin-only" >
+
+                            <div class="col-xl-3 col-md-6">
+                                <div class="card bg-success text-white mb-4">
+                                    <div class="card-body">
+										<i class="far fa-question-circle"></i> NGÂN HÀNG CÂU HỎI - 
+										<a class="text-white " href="javascript:sq_question();"><span id="question_count"></span></a>
+									</div>
+                                    <div class="card-footer d-flex align-items-center justify-content-between">
+										<div class="sb-nav-link-icon">
+											<i class="fas fa-list"></i> 
+											<a class="small text-white " href="javascript:sq_question();">Xem chi tiết</a>
+										</div>
+										<div class="sb-nav-link-icon">
+											<i class="fas fa-plus"></i>
+											<a class="small text-white" href="javascript:sq_question_new();"> Thêm mới</a> 
+										</div>
+                                    </div>
+                                </div>
+                            </div>
+							
+                            <div class="col-xl-3 col-md-6">
+                                <div class="card bg-secondary text-white mb-4">
+                                    <div class="card-body">
+										<i class="fas fa-address-book"></i> BÀI THI - 
+										<a class="text-white " href="javascript:sq_quiz();"><span id="quiz_count"></span></a>
+									</div>
+									
+                                    <div class="card-footer d-flex align-items-center justify-content-between">
+										<div class="sb-nav-link-icon">
+											<i class="fas fa-list"></i> 
+											<a class="small text-white " href="javascript:sq_quiz();">Xem chi tiết</a>
+										</div>
+										<div class="sb-nav-link-icon">
+											<i class="fas fa-plus"></i>
+											<a class="small text-white" href="javascript:sq_quiz_new();"> Thêm mới</a> 
+										</div>
+                                    </div>
+                                </div>
+                            </div>
+							
+                            <div class="col-xl-3 col-md-6">
+                                <div class="card bg-danger text-white mb-4">
+                                    <div class="card-body">
+										<i class="fas fa-certificate"></i> BẢNG KẾT QUẢ - 
+										<a class="text-white " href="javascript:sq_result();"><span id="result_count"></span></a>
+									</div>								
+                                    <div class="card-footer d-flex align-items-center justify-content-between">
+										<div class="sb-nav-link-icon">
+											<i class="fas fa-list"></i> 
+											<a class="small text-white " href="javascript:sq_result();">Xem chi tiết</a>
+										</div>
+                                    </div>
+                                </div>
+                            </div>
+							<div class="col-xl-3 col-md-6">
+                                <div class="card bg-primary text-white mb-4">
+                                    <div class="card-body">
+										<div class="sb-nav-link-icon">
+											<i class="fas fa-users"></i> TÀI KHOẢN - 
+											<a class="text-white " href="javascript:user();"><span id="user_count"></span></a>
+										</div>
+									</div>
+									
+                                    <div class="card-footer d-flex align-items-center justify-content-between">
+										<a class="small text-white " href="javascript:user();">Xem chi tiết</a>
+										<a class="small text-white" href="javascript:addNewUser();">Thêm mới</a>    
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                    </div>
+                </main>

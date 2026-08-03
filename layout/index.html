@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta content="initial-scale=1, minimum-scale=1, width=device-width" name="viewport">
+	<meta name="robots" content="all,follow">
+	<title>Đăng nhập &mdash; Savquiz</title>
+	<link rel="icon" href="images/logo.png" sizes="32x32">
+	<!-- inject:css -->
+  	<link rel="stylesheet" href="vendors/fomantic-ui/semantic.min.css">
+  	<link rel="stylesheet" href="css/main.css">
+  	<!-- endinject -->
+</head>
+<body>
+    <div class="ui container centered grid">
+        <div class="five wide computer sixteen wide tablet sixteen wide phone column" style="margin-top: 10%;">
+    
+	<h2 class="ui blue image header">
+      <div class="content">
+        ĐĂNG NHẬP HỆ THỐNG
+      </div>
+    </h2>
+	
+	
+			<form action="" method="POST">
+                <div class="ui segment">
+         
+                    <div class="ui form">
+					
+					
+						<div class="field">
+						  <div class="ui left icon input">
+							<i class="user icon"></i>
+							<input type="text" name="username" id="username" placeholder="Tên đăng nhập">
+						  </div>
+						</div>
+						<div class="field">
+						  <div class="ui left icon input">
+							<i class="lock icon"></i>
+							<input type="password" id="password" name="password" placeholder="Mật khẩu">
+						  </div>
+						</div>
+						 <div class="ui error message"> </div>
+					
+                     
+                    </div>  
+                    <br>
+                    <a   href="javascript:login();" style="width: 100%;" class="ui blue button">
+                        <i class="sign in alternate icon"></i>
+                        ĐĂNG NHẬP
+                    </a>
+                    <br><br>
+					
+		
+                </div>
+            </form>
+        </div>
+    </div>
+</body>
+<script src="vendors/jquery/jquery.min.js"></script>
+<script src="vendors/fomantic-ui/semantic.min.js"></script>
+        <script src="js/custom.js"></script>
+		
+		<script>
+$(document).keypress(function (e) {
+ var key = e.which;
+ if(key == 13)  // the enter key code
+  {
+    login();
+  }
+});  
+	let arg={user_token:localStorage.getItem('user_token')}
+	if(localStorage.getItem('user_token')!=null)
+		$.post(api_site_url+"commondata/validateToken",arg,function(data){
+			if(data.trim()=="success"){
+				window.location="dashboard.html";
+				return;	
+			}
+		});
+
+		</script>
+
+</html>

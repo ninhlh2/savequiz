@@ -1,0 +1,78 @@
+CRITICAL - 2023-02-22 20:53:41 --> Table 'savquiz.sq_user' doesn't exist
+#0 /app/app/system/Database/MySQLi/Connection.php(331): mysqli->query()
+#1 /app/app/system/Database/BaseConnection.php(741): CodeIgniter\Database\MySQLi\Connection->execute()
+#2 /app/app/system/Database/BaseConnection.php(669): CodeIgniter\Database\BaseConnection->simpleQuery()
+#3 /app/app/app/Controllers/Quiz.php(740): CodeIgniter\Database\BaseConnection->query()
+#4 /app/app/app/Controllers/Quiz.php(56): App\Controllers\Quiz->validateToken()
+#5 /app/app/system/CodeIgniter.php(918): App\Controllers\Quiz->getList()
+#6 /app/app/system/CodeIgniter.php(404): CodeIgniter\CodeIgniter->runController()
+#7 /app/app/system/CodeIgniter.php(312): CodeIgniter\CodeIgniter->handleRequest()
+#8 /app/app/public/index.php(45): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2023-02-22 20:54:52 --> Table 'savquiz.sq_user' doesn't exist
+#0 /app/app/system/Database/MySQLi/Connection.php(331): mysqli->query()
+#1 /app/app/system/Database/BaseConnection.php(741): CodeIgniter\Database\MySQLi\Connection->execute()
+#2 /app/app/system/Database/BaseConnection.php(669): CodeIgniter\Database\BaseConnection->simpleQuery()
+#3 /app/app/app/Controllers/Quiz.php(740): CodeIgniter\Database\BaseConnection->query()
+#4 /app/app/app/Controllers/Quiz.php(193): App\Controllers\Quiz->validateToken()
+#5 /app/app/system/CodeIgniter.php(918): App\Controllers\Quiz->edit()
+#6 /app/app/system/CodeIgniter.php(404): CodeIgniter\CodeIgniter->runController()
+#7 /app/app/system/CodeIgniter.php(312): CodeIgniter\CodeIgniter->handleRequest()
+#8 /app/app/public/index.php(45): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2023-02-22 20:55:20 --> Table 'savquiz.sq_user' doesn't exist
+#0 /app/app/system/Database/MySQLi/Connection.php(331): mysqli->query()
+#1 /app/app/system/Database/BaseConnection.php(741): CodeIgniter\Database\MySQLi\Connection->execute()
+#2 /app/app/system/Database/BaseConnection.php(669): CodeIgniter\Database\BaseConnection->simpleQuery()
+#3 /app/app/app/Controllers/Quiz.php(740): CodeIgniter\Database\BaseConnection->query()
+#4 /app/app/system/CodeIgniter.php(918): App\Controllers\Quiz->validateToken()
+#5 /app/app/system/CodeIgniter.php(404): CodeIgniter\CodeIgniter->runController()
+#6 /app/app/system/CodeIgniter.php(312): CodeIgniter\CodeIgniter->handleRequest()
+#7 /app/app/public/index.php(45): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2023-02-22 20:55:32 --> Too few arguments to function App\Controllers\Quiz::makeRequiredArrayFormat(), 0 passed in /app/app/system/CodeIgniter.php on line 918 and exactly 1 expected
+#0 /app/app/system/CodeIgniter.php(918): App\Controllers\Quiz->makeRequiredArrayFormat()
+#1 /app/app/system/CodeIgniter.php(404): CodeIgniter\CodeIgniter->runController()
+#2 /app/app/system/CodeIgniter.php(312): CodeIgniter\CodeIgniter->handleRequest()
+#3 /app/app/public/index.php(45): CodeIgniter\CodeIgniter->run()
+#4 {main}
+CRITICAL - 2023-02-22 21:31:14 --> Table 'savquiz.sq_user' doesn't exist
+#0 /app/app/system/Database/MySQLi/Connection.php(331): mysqli->query()
+#1 /app/app/system/Database/BaseConnection.php(741): CodeIgniter\Database\MySQLi\Connection->execute()
+#2 /app/app/system/Database/BaseConnection.php(669): CodeIgniter\Database\BaseConnection->simpleQuery()
+#3 /app/app/app/Controllers/Login.php(27): CodeIgniter\Database\BaseConnection->query()
+#4 /app/app/system/CodeIgniter.php(918): App\Controllers\Login->index()
+#5 /app/app/system/CodeIgniter.php(404): CodeIgniter\CodeIgniter->runController()
+#6 /app/app/system/CodeIgniter.php(312): CodeIgniter\CodeIgniter->handleRequest()
+#7 /app/app/public/index.php(45): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2023-02-22 21:31:24 --> Table 'savquiz.sq_user' doesn't exist
+#0 /app/app/system/Database/MySQLi/Connection.php(331): mysqli->query()
+#1 /app/app/system/Database/BaseConnection.php(741): CodeIgniter\Database\MySQLi\Connection->execute()
+#2 /app/app/system/Database/BaseConnection.php(669): CodeIgniter\Database\BaseConnection->simpleQuery()
+#3 /app/app/app/Controllers/Login.php(27): CodeIgniter\Database\BaseConnection->query()
+#4 /app/app/system/CodeIgniter.php(918): App\Controllers\Login->index()
+#5 /app/app/system/CodeIgniter.php(404): CodeIgniter\CodeIgniter->runController()
+#6 /app/app/system/CodeIgniter.php(312): CodeIgniter\CodeIgniter->handleRequest()
+#7 /app/app/public/index.php(45): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2023-02-22 21:31:40 --> Table 'savquiz.sq_user' doesn't exist
+#0 /app/app/system/Database/MySQLi/Connection.php(331): mysqli->query()
+#1 /app/app/system/Database/BaseConnection.php(741): CodeIgniter\Database\MySQLi\Connection->execute()
+#2 /app/app/system/Database/BaseConnection.php(669): CodeIgniter\Database\BaseConnection->simpleQuery()
+#3 /app/app/app/Controllers/Login.php(27): CodeIgniter\Database\BaseConnection->query()
+#4 /app/app/system/CodeIgniter.php(918): App\Controllers\Login->index()
+#5 /app/app/system/CodeIgniter.php(404): CodeIgniter\CodeIgniter->runController()
+#6 /app/app/system/CodeIgniter.php(312): CodeIgniter\CodeIgniter->handleRequest()
+#7 /app/app/public/index.php(45): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2023-02-22 21:31:50 --> Table 'savquiz.sq_user' doesn't exist
+#0 /app/app/system/Database/MySQLi/Connection.php(331): mysqli->query()
+#1 /app/app/system/Database/BaseConnection.php(741): CodeIgniter\Database\MySQLi\Connection->execute()
+#2 /app/app/system/Database/BaseConnection.php(669): CodeIgniter\Database\BaseConnection->simpleQuery()
+#3 /app/app/app/Controllers/Login.php(27): CodeIgniter\Database\BaseConnection->query()
+#4 /app/app/system/CodeIgniter.php(918): App\Controllers\Login->index()
+#5 /app/app/system/CodeIgniter.php(404): CodeIgniter\CodeIgniter->runController()
+#6 /app/app/system/CodeIgniter.php(312): CodeIgniter\CodeIgniter->handleRequest()
+#7 /app/app/public/index.php(45): CodeIgniter\CodeIgniter->run()
+#8 {main}
